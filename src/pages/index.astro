@@ -1,0 +1,88 @@
+---
+import "../styles/main.css";
+import HeroSection from "../components/HeroSection.astro";
+import FeaturesSection from "../components/FeaturesSection.astro";
+import HowToSection from "../components/HowToSection.astro";
+import FlavorsSection from "../components/FlavorsSection.astro";
+import PricesSection from "../components/PricesSection.astro";
+import ReviewsSection from "../components/ReviewsSection.astro";
+import FaqSection from "../components/FaqSection.astro";
+import OrderSection from "../components/OrderSection.astro";
+import ClosingSection from "../components/ClosingSection.astro";
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#d62400" />
+    <meta
+      name="description"
+      content="Bumbu nasi goreng siap pakai Bumbusego. Masak nasi goreng ala abang-abang tanpa ngulek bumbu dari awal."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bumbusego" />
+    <meta property="og:title" content="Bumbusego - Masak nasi goreng ala abang-abang" />
+    <meta
+      property="og:description"
+      content="Bumbu Nasi Goreng Instan Siap Pakai. Masak nasi goreng ala abang-abang tanpa ngulek bumbu dari awal."
+    />
+    <meta property="og:image" content="/assets/meta-image.webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:alt" content="Bumbusego - bumbu nasi goreng instan siap pakai" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bumbusego - Masak nasi goreng ala abang-abang" />
+    <meta
+      name="twitter:description"
+      content="Bumbu Nasi Goreng Instan Siap Pakai. Masak nasi goreng ala abang-abang tanpa ngulek bumbu dari awal."
+    />
+    <meta name="twitter:image" content="/assets/meta-image.webp" />
+    <title>Bumbusego — Masak nasi goreng ala abang-abang</title>
+    <link rel="icon" href="/assets/figma/logo.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/assets/figma/bricolage.woff2?v=2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/figma/lato-regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/figma/lato-bold.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+  </head>
+  <body>
+    <a class="skip" href="#pesan">Lewati ke formulir pesanan</a>
+    <div class="viewport">
+      <div class="shell">
+        <main class="stage">
+          <HeroSection />
+          <FeaturesSection />
+          <HowToSection />
+          <FlavorsSection />
+          <PricesSection />
+          <ReviewsSection />
+          <FaqSection />
+          <OrderSection />
+          <ClosingSection />
+        </main>
+      </div>
+    </div>
+    <script>
+      import "../scripts/main.ts";
+    </script>
+  </body>
+</html>

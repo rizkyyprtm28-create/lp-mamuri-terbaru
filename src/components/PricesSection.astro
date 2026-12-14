@@ -1,0 +1,66 @@
+---
+import { BUNDLES, PRICE_ROWS } from "../data/bumbusego";
+---
+
+<section class="prices" aria-labelledby="prices-title">
+  <h2 class="prices-title" id="prices-title">HARGA SPESIAL!!!</h2>
+  <p class="hl">HANYA UNTUK HARI INI</p>
+  <div class="price-table">
+    <div class="price-head">
+      <span>VARIAN</span>
+      <span>115gr (bisa 6 porsi)</span>
+      <span>210gr (bisa 12 porsi)</span>
+    </div>
+
+    {PRICE_ROWS.map((row, idx) => (
+      <div class={`prow r${idx + 1}`}>
+        <span class="pname">
+          {row.variant}
+          {row.bestSeller && (
+            <span class="best-tag" title="Best Seller">
+              <img src="/assets/figma/best-seller.svg" width="8" height="8" alt="" />
+              Best
+            </span>
+          )}
+        </span>
+
+        <div class="pcell c2">
+          {row.p115 ? (
+            <>
+              <span class="pstrike">{row.p115.strike}</span>
+              <span class="pprice">{row.p115.sale}</span>
+            </>
+          ) : (
+            <span class="pdash">-</span>
+          )}
+        </div>
+
+        <div class="pcell c3">
+          <span class="pstrike">{row.p210.strike}</span>
+          <span class="pprice">{row.p210.sale}</span>
+        </div>
+      </div>
+    ))}
+
+    {BUNDLES.map((bundle) => (
+      <div class={`pack ${bundle.side}`}>
+        <h3>{bundle.title}</h3>
+        <span class="pstrike">{bundle.strike}</span>
+        <span class="pprice">{bundle.sale}</span>
+      </div>
+    ))}
+
+    <a class="custom-card" href="#pesan" data-variant="Custom Bundling">
+      <span>Custom Bundling</span>
+      <strong>Chat Kami</strong>
+    </a>
+  </div>
+
+  <div class="prices-cta">
+    <h3>Ambil harga spesial lewat whatsapp</h3>
+    <a class="btn prices-btn" href="#pesan" data-cta="harga">
+      <img src="/assets/figma/whatsapp.svg" width="29" height="29" alt="" />
+      Pesan Sekarang
+    </a>
+  </div>
+</section>

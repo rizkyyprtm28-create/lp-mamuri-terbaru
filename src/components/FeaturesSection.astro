@@ -1,0 +1,15 @@
+---
+import { FEATURES } from "../data/bumbusego";
+---
+
+<section class="features" aria-label="Keunggulan Bumbusego">
+  {FEATURES.map((item) => (
+    <div class="feature">
+      <img src="/assets/figma/check.svg" width="32" height="32" alt="" />
+      <div>
+        <strong>{item.title}</strong>
+        <span>{item.description}</span>
+      </div>
+    </div>
+  ))}
+</section>

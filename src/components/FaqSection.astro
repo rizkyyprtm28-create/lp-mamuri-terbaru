@@ -1,0 +1,18 @@
+---
+import { FAQS } from "../data/bumbusego";
+---
+
+<section class="faq tex" aria-labelledby="faq-title">
+  <p class="faq-ribbon">FAQs</p>
+  <h2 class="faq-title" id="faq-title">Yang sering ditanyakan</h2>
+  <div class="faq-list">
+    {FAQS.map((item) => (
+      <details class="faq-card">
+        <summary>
+          <h3>{item.question}</h3>
+        </summary>
+        <p>{item.answer}</p>
+      </details>
+    ))}
+  </div>
+</section>

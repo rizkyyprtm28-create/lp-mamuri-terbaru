@@ -1,0 +1,67 @@
+---
+import { DISPLAY_PHONE, ORDER_VARIANTS } from "../data/bumbusego";
+---
+
+<section class="order" id="pesan" aria-labelledby="order-title">
+  <h2 class="order-title" id="order-title">
+    Isi form, admin kami<br />balas lewat WhatsApp
+  </h2>
+  <form class="order-form" id="order-form" novalidate>
+    <div class="field f1">
+      <label for="nama">Nama</label>
+      <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Nama Bunda" required />
+    </div>
+
+    <div class="field f2">
+      <label for="varian">Varian yang diminati</label>
+      <div class="select-wrap">
+        <select id="varian" name="varian" required>
+          <option value="" selected>Pilih varian</option>
+          {ORDER_VARIANTS.map((variant) => (
+            <option value={variant}>{variant}</option>
+          ))}
+        </select>
+      </div>
+    </div>
+
+    <div class="field f3">
+      <label for="ukuran">Ukuran</label>
+      <div class="select-wrap">
+        <select id="ukuran" name="ukuran" required>
+          <option value="" selected>Pilih ukuran</option>
+          <option value="115gr">115gr</option>
+          <option value="210gr">210gr</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field f4">
+      <label for="jumlah">Jumlah</label>
+      <input
+        id="jumlah"
+        name="jumlah"
+        type="number"
+        inputmode="numeric"
+        min="1"
+        max="20"
+        step="1"
+        value="1"
+        required
+      />
+    </div>
+
+    <div class="field f5">
+      <label for="catatan">Pesan tambahan (boleh kosong)</label>
+      <input id="catatan" name="catatan" type="text" placeholder="Contoh: kirim besok pagi" />
+    </div>
+  </form>
+
+  <p class="form-status" id="form-status" role="status"></p>
+
+  <button class="btn order-btn" type="submit" form="order-form" aria-describedby="form-status">
+    <img src="/assets/figma/whatsapp.svg" width="29" height="29" alt="" />
+    Kirim form ke Whatsapp
+  </button>
+
+  <p class="order-number">{DISPLAY_PHONE}</p>
+</section>

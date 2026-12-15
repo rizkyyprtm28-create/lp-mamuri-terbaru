@@ -5,8 +5,11 @@ export interface ValueItem {
 }
 
 export interface StepItem {
-  step: string;
-  title: string;
+  step: number;
+  image: string;
+  width: number;
+  height: number;
+  alt: string;
   label: string;
 }
 
@@ -112,18 +115,27 @@ export const MENU_IDEAS: string[] = [
 
 export const STEPS: StepItem[] = [
   {
-    step: "01",
-    title: "Siapkan Bahan",
+    step: 1,
+    image: "/assets/mamuri/nasi-putih.webp",
+    width: 450,
+    height: 298,
+    alt: "Bahan masakan favorit siap diolah",
     label: "Siapkan bahan masakan favoritmu.",
   },
   {
-    step: "02",
-    title: "Tambahkan Mamuri",
+    step: 2,
+    image: "/assets/mamuri/mamuri-msg.webp",
+    width: 800,
+    height: 800,
+    alt: "Botol Bumbu Ajaib Mamuri",
     label: "Tambahkan Bumbu Ajaib Mamuri sesuai takaran dan selera.",
   },
   {
-    step: "03",
-    title: "Masak & Sajikan",
+    step: 3,
+    image: "/assets/mamuri/nasi-goreng.webp",
+    width: 790,
+    height: 440,
+    alt: "Hidangan matang siap disajikan",
     label: "Masak hingga matang, lalu sajikan.",
   },
 ];

@@ -20,16 +20,21 @@ import { MENU_IDEAS, STEPS } from "../data/mamuri";
 
   <div class="steps-card">
     <h3 class="steps-heading">Masak praktis dalam 3 langkah</h3>
-    <ol class="steps-list">
+    <div class="steps-grid">
       {STEPS.map((item) => (
-        <li class="step-row">
-          <span class="step-num">{item.step}</span>
-          <div class="step-copy">
-            <strong>{item.title}</strong>
-            <p>{item.label}</p>
-          </div>
-        </li>
+        <div class="step-row">
+          <span class="step-badge">{item.step}</span>
+          <img
+            class="ambient-float"
+            src={item.image}
+            width={item.width}
+            height={item.height}
+            alt={item.alt}
+            loading="lazy"
+          />
+          <p>{item.label}</p>
+        </div>
       ))}
-    </ol>
+    </div>
   </div>
 </section>

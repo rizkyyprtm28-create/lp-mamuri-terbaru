@@ -133,9 +133,9 @@ export const STEPS: StepItem[] = [
   {
     step: 3,
     image: "/assets/mamuri/nasi-goreng.webp",
-    width: 790,
-    height: 440,
-    alt: "Hidangan matang siap disajikan",
+    width: 800,
+    height: 450,
+    alt: "Hidangan matang siap disajikan dengan Bumbu Ajaib Mamuri",
     label: "Masak hingga matang, lalu sajikan.",
   },
 ];

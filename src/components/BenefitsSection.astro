@@ -1,0 +1,17 @@
+---
+import { BENEFITS } from "../data/mamuri";
+---
+
+<section class="benefits" aria-labelledby="benefits-title">
+  <h2 class="section-title white" id="benefits-title">
+    Satu botol, banyak kemudahan!
+  </h2>
+  <div class="benefit-list">
+    {BENEFITS.map((item) => (
+      <div class="benefit-card">
+        <img src="/assets/figma/check.svg" width="26" height="26" alt="" />
+        <p>{item}</p>
+      </div>
+    ))}
+  </div>
+</section>

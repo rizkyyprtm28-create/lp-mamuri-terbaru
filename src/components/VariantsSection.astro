@@ -1,0 +1,38 @@
+---
+import { VARIANTS } from "../data/mamuri";
+---
+
+<section class="variants tex" id="varian-section" aria-labelledby="variants-title">
+  <p class="section-ribbon green">PILIHAN VARIAN</p>
+  <h2 class="section-title red" id="variants-title">Pilih bumbu sesuai kebutuhanmu!</h2>
+  <p class="hl">TERSEDIA MSG &amp; NON-MSG</p>
+
+  <div class="variant-grid">
+    {VARIANTS.map((variant) => (
+      <a
+        class={`variant-card accent-${variant.accent}`}
+        href="#pesan"
+        data-select-package="coba-coba"
+        data-select-combo={variant.defaultCombo}
+      >
+        <span class={`variant-badge badge-${variant.accent}`}>{variant.badge}</span>
+        <div class="variant-img-wrap">
+          <img
+            class="ambient-float"
+            src={variant.image}
+            width={variant.width}
+            height={variant.height}
+            alt={variant.alt}
+            loading="lazy"
+          />
+        </div>
+        <div class="variant-body">
+          <h3>{variant.name}</h3>
+          <p class="variant-weight">{variant.weight}</p>
+          <p class="variant-desc">{variant.description}</p>
+          <span class="variant-pick">Pilih {variant.name} →</span>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>

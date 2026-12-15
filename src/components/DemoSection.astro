@@ -1,0 +1,39 @@
+---
+import { MENU_IDEAS, STEPS } from "../data/mamuri";
+---
+
+<section class="demo" aria-labelledby="demo-title">
+  <h2 class="section-title white" id="demo-title">
+    Satu bumbu, banyak menu favorit keluarga!
+  </h2>
+  <p class="demo-sub">
+    Hari ini nasi goreng, besok sayur sop, lusa ayam lada hitam? Nggak perlu gonta-ganti bumbu
+    setiap ganti menu.
+  </p>
+
+  <ul class="menu-chips" aria-label="Contoh menu masakan">
+    {MENU_IDEAS.map((menu) => (
+      <li class="menu-chip">{menu}</li>
+    ))}
+  </ul>
+
+  <div class="demo-steps-box">
+    <h3 class="demo-steps-title">Masak praktis dalam 3 langkah</h3>
+    <div class="steps-grid">
+      {STEPS.map((step) => (
+        <div class="step">
+          <span class="step-badge">{step.step}</span>
+          <img
+            class="ambient-float"
+            src={step.image}
+            width={step.width}
+            height={step.height}
+            alt={step.alt}
+            loading="lazy"
+          />
+          <p>{step.label}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

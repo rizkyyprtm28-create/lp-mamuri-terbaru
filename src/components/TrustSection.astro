@@ -1,0 +1,43 @@
+---
+import { TRUST_BADGES } from "../data/mamuri";
+---
+
+<section class="trust" aria-labelledby="trust-title">
+  <p class="section-ribbon dark">TERPERCAYA &amp; AMAN</p>
+  <h2 class="section-title white" id="trust-title">
+    Buktikan sendiri praktisnya masak pakai Mamuri!
+  </h2>
+
+  <div class="trust-badges" aria-label="Jaminan kualitas Mamuri">
+    {TRUST_BADGES.map((item) => (
+      <div class="trust-badge">
+        <strong>{item.label}</strong>
+        <span>{item.detail}</span>
+      </div>
+    ))}
+  </div>
+
+  <div class="proof-stage">
+    <p class="proof-label">GALERI HASIL MASAKAN &amp; ULASAN PELANGGAN</p>
+    <p class="proof-note">
+      Ruang ini disiapkan khusus untuk menampilkan ulasan asli pelanggan, rating aktual, serta
+      foto dan video hasil masakan pelanggan Mamuri yang terverifikasi.
+    </p>
+    <div class="proof-slots" aria-hidden="true">
+      <div class="proof-slot">
+        <span>Ulasan Asli<br />Pelanggan</span>
+      </div>
+      <div class="proof-slot">
+        <span>Video Hasil<br />Masakan</span>
+      </div>
+      <div class="proof-slot">
+        <span>Rating Aktual<br />Terverifikasi</span>
+      </div>
+    </div>
+  </div>
+
+  <a class="btn trust-btn" href="#offering" data-cta="trust">
+    <img src="/assets/figma/whatsapp.svg" width="24" height="24" alt="" />
+    <span>YUK, COBA MAMURI SEKARANG!</span>
+  </a>
+</section>

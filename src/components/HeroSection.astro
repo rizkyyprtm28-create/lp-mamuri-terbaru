@@ -1,36 +1,58 @@
+---
+import { HERO } from "../data/mamuri";
+---
+
 <section class="hero tex" aria-labelledby="hero-title">
-  <img class="hero-logo" src="/assets/figma/logo.svg" width="66" height="40" alt="Bumbu Sego" />
-  <p class="hero-eyebrow">Bumbu Nasi Goreng Instan Siap Pakai</p>
-  <h1 class="hero-title" id="hero-title">
-    MASAK NASI GORENG<br />ALA ABANG-ABANG
-  </h1>
-  <p class="hl">SEKELUARGA KEBAGIAN</p>
-  <p class="hero-copy">
-    Bumbunya sudah siap, tinggal masak. Tersedia dalam berbagai varian rasa.
-  </p>
-  <div class="hero-ellipse" aria-hidden="true"></div>
   <img
-    class="hero-photo"
-    src="/assets/figma/hero.webp"
-    width="1078"
-    height="1126"
-    alt="Perempuan memasak nasi goreng dengan bumbu Bumbusego Original"
-    fetchpriority="high"
+    class="hero-logo"
+    src="/assets/mamuri/logo.webp"
+    width="640"
+    height="257"
+    alt="Mamuri — Masak Mudah Setiap Hari"
   />
-  <div class="badge badge-cart">
-    <img src="/assets/figma/cart.svg" width="19" height="19" alt="" />
-    <p>Sudah dibeli 60rb++<br />di Tiktok &amp; Shopee</p>
+  <p class="hero-eyebrow">{HERO.eyebrow}</p>
+  <h1 class="hero-title" id="hero-title">{HERO.title}</h1>
+  <p class="hl">{HERO.highlight}</p>
+  <p class="hero-copy">{HERO.description}</p>
+
+  <div class="hero-stage">
+    <div class="hero-ellipse" aria-hidden="true"></div>
+    <div class="hero-jars">
+      <img
+        class="hero-jar jar-msg"
+        src="/assets/mamuri/mamuri-msg.webp"
+        width="800"
+        height="800"
+        alt="Bumbu Ajaib Serbaguna Mamuri MSG 195g"
+        fetchpriority="high"
+      />
+      <img
+        class="hero-jar jar-non-msg"
+        src="/assets/mamuri/mamuri-non-msg.webp"
+        width="800"
+        height="800"
+        alt="Bumbu Ajaib Serbaguna Mamuri Non-MSG 195g"
+        fetchpriority="high"
+      />
+    </div>
+    <div class="badge badge-left">
+      <img src="/assets/figma/halal.svg" width="16" height="28" alt="" />
+      <p>Halal · BPOM<br />Tanpa Pengawet</p>
+    </div>
+    <div class="badge badge-right">
+      <img src="/assets/figma/check.svg" width="20" height="20" alt="" />
+      <p>Hingga 20x Masak<br />per Botol (195g)</p>
+    </div>
   </div>
-  <div class="badge badge-halal">
-    <img src="/assets/figma/halal.svg" width="16" height="28" alt="" />
-    <p>Bersertifikat<br />Halal Indonesia</p>
+
+  <div class="hero-offer-band">
+    <p class="hero-offer-text">{HERO.offerNote}</p>
+    <a class="btn hero-btn" href="#offering" data-cta="hero">
+      <span class="cta-shine-wrap" aria-hidden="true">
+        <span class="cta-shine"></span>
+      </span>
+      <img src="/assets/figma/whatsapp.svg" width="24" height="24" alt="" />
+      <span>{HERO.cta}</span>
+    </a>
   </div>
-  <div class="hero-band"></div>
-  <a class="btn hero-btn" href="#pesan" data-cta="hero">
-    <span class="cta-shine-wrap" aria-hidden="true">
-      <span class="cta-shine"></span>
-    </span>
-    <img src="/assets/figma/whatsapp.svg" width="29" height="29" alt="" />
-    Pesan Sekarang
-  </a>
 </section>

@@ -1,0 +1,52 @@
+---
+import { OFFERS } from "../data/mamuri";
+---
+
+<section class="offering tex" id="offering" aria-labelledby="offering-title">
+  <p class="section-ribbon red">PENAWARAN SPESIAL</p>
+  <h2 class="section-title red" id="offering-title">
+    Coba satu atau stok dua biar makin hemat!
+  </h2>
+  <p class="offering-sub">
+    Pilih paket sesuai kebutuhan dapurmu dan nikmati bonus ilmu masak dari Mamuri.
+  </p>
+
+  <div class="offer-cards">
+    {OFFERS.map((offer) => (
+      <article class={`offer-card ${offer.featured ? "is-featured" : ""}`}>
+        {offer.savingsBadge && <span class="offer-ribbon">{offer.savingsBadge}</span>}
+        <div class="offer-head">
+          <span class="offer-kicker">
+            {offer.label} <span>|</span> {offer.qtyLabel}
+          </span>
+          <div class="offer-price-row">
+            {offer.strikePrice && <span class="offer-strike">{offer.strikePrice}</span>}
+            <strong class="offer-price">{offer.priceFormatted}</strong>
+          </div>
+        </div>
+
+        <p class="offer-lead">{offer.lead}</p>
+        <p class="offer-choice">{offer.choiceNote}</p>
+
+        <ul class="offer-bullets">
+          {offer.bullets.map((bullet) => (
+            <li>
+              <img src="/assets/figma/check.svg" width="18" height="18" alt="" />
+              <span>{bullet}</span>
+            </li>
+          ))}
+        </ul>
+
+        <a
+          class={`btn offer-btn ${offer.featured ? "btn-red" : ""}`}
+          href="#pesan"
+          data-select-package={offer.id}
+          data-select-combo={offer.combos[0]}
+        >
+          <img src="/assets/figma/whatsapp.svg" width="22" height="22" alt="" />
+          <span>{offer.cta}</span>
+        </a>
+      </article>
+    ))}
+  </div>
+</section>

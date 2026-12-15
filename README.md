@@ -1,6 +1,6 @@
-# Bumbusego Landing Page
+# Mamuri — Bumbu Ajaib Serbaguna Landing Page
 
-Landing page Bumbusego ("Masak nasi goreng ala abang-abang") yang dibangun ulang menggunakan **Astro** dengan aset lokal, desain mobile-first responsif, animasi scroll reveal, FAQ interaktif, dan form pemesanan langsung ke WhatsApp.
+Landing page **Mamuri** ("Masak enak nggak harus ribet dan boros!") yang dibangun menggunakan **Astro** dengan desain mobile-first responsif, animasi scroll reveal, pilihan paket & varian MSG / Non-MSG, serta form pemesanan langsung ke WhatsApp.
 
 ## Pengembangan Lokal
 

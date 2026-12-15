@@ -1,15 +1,18 @@
 ---
 import { BENEFITS } from "../data/mamuri";
+import Icon from "./Icon.astro";
 ---
 
-<section class="benefits" aria-labelledby="benefits-title">
-  <h2 class="section-title white" id="benefits-title">
-    Satu botol, banyak kemudahan!
-  </h2>
-  <div class="benefit-list">
+<section class="section-pad benefits" aria-labelledby="benefits-title">
+  <span class="eyebrow green">KEUNGGULAN MAMURI</span>
+  <h2 class="section-title" id="benefits-title">Satu botol, banyak kemudahan!</h2>
+
+  <div class="benefit-grid">
     {BENEFITS.map((item) => (
-      <div class="benefit-card">
-        <img src="/assets/figma/check.svg" width="26" height="26" alt="" />
+      <div class="benefit-tile">
+        <span class="benefit-icon">
+          <Icon name="check" size={20} />
+        </span>
         <p>{item}</p>
       </div>
     ))}

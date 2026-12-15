@@ -1,39 +1,45 @@
 ---
 import { VALUE_ITEMS } from "../data/mamuri";
+import Icon from "./Icon.astro";
 ---
 
-<section class="value tex" aria-labelledby="value-title">
-  <p class="section-ribbon red">VALUE FOR MONEY</p>
-  <h2 class="section-title red" id="value-title">
-    Bayar bumbunya, dapat bonus ilmu masaknya!
-  </h2>
-  <p class="value-sub">
-    Mulai Rp2.500-an untuk kebutuhan bumbu sekali masak, kamu juga bisa mendapatkan solusi saat
-    bingung mau masak apa.*
-  </p>
+<section class="section-pad value" aria-labelledby="value-title">
+  <div class="value-shell">
+    <span class="eyebrow crimson">VALUE FOR MONEY</span>
+    <h2 class="section-title" id="value-title">
+      Bayar bumbunya, dapat bonus ilmu masaknya!
+    </h2>
+    <p class="section-lead">
+      Mulai Rp2.500-an untuk kebutuhan bumbu sekali masak, kamu juga bisa mendapatkan solusi saat
+      bingung mau masak apa.*
+    </p>
 
-  <div class="value-cards">
-    {VALUE_ITEMS.map((item) => (
-      <article class="value-card">
-        <span class="value-num">{item.number}</span>
-        <div>
+    <div class="value-list">
+      {VALUE_ITEMS.map((item, idx) => (
+        <article class="value-card">
+          <div class="value-top">
+            <span class="value-num">{item.number}</span>
+            {idx > 0 && <span class="value-free-tag">BONUS FREE</span>}
+          </div>
           <h3>{item.title}</h3>
           <p>{item.description}</p>
-        </div>
-      </article>
-    ))}
+        </article>
+      ))}
+    </div>
+
+    <div class="value-callout">
+      <p class="value-summary">
+        Lebih hemat belanjanya, lebih praktis masaknya, lebih banyak ide menunya!
+      </p>
+      <p class="value-footnote">
+        *Estimasi Rp2.475 sekali masak untuk Paket Hemat Rp99.000, dengan asumsi 40 kali masak.
+        Takaran dapat berbeda sesuai menu dan porsi.
+      </p>
+    </div>
+
+    <a class="btn btn-primary" href="#offering" data-cta="value">
+      <span>MAU BUMBU + BONUS ILMU MASAK!</span>
+      <Icon name="arrow" size={18} />
+    </a>
   </div>
-
-  <p class="value-summary">
-    Lebih hemat belanjanya, lebih praktis masaknya, lebih banyak ide menunya!
-  </p>
-  <p class="value-footnote">
-    *Estimasi Rp2.475 sekali masak untuk Paket Hemat Rp99.000, dengan asumsi 40 kali masak.
-    Takaran dapat berbeda sesuai menu dan porsi.
-  </p>
-
-  <a class="btn value-btn" href="#offering" data-cta="value">
-    <img src="/assets/figma/whatsapp.svg" width="24" height="24" alt="" />
-    <span>MAU BUMBU + BONUS ILMU MASAK!</span>
-  </a>
 </section>

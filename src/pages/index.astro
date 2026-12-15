@@ -18,7 +18,7 @@ import ClosingSection from "../components/ClosingSection.astro";
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#d62400" />
+    <meta name="theme-color" content="#A81214" />
     <meta
       name="description"
       content="Bumbu Ajaib Serbaguna Mamuri. Cukup satu bumbu untuk 1001 menu masakan. Mulai Rp55.000, gratis akses e-course, member area, dan konsultasi chef."
@@ -41,33 +41,30 @@ import ClosingSection from "../components/ClosingSection.astro";
     <meta name="twitter:image" content="/assets/mamuri/mamuri-msg.webp" />
     <title>Mamuri — Bumbu Ajaib Serbaguna | Masak Mudah Setiap Hari</title>
     <link rel="icon" href="/assets/mamuri/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      rel="preload"
-      href="/assets/figma/bricolage.woff2?v=2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="/assets/figma/lato-regular.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="/assets/figma/lato-bold.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
     />
   </head>
   <body>
     <a class="skip" href="#pesan">Lewati ke formulir pesanan</a>
-    <div class="viewport">
+    <div class="page-bg">
       <div class="shell">
-        <main class="stage">
+        <header class="topbar">
+          <a class="topbar-brand" href="#top" aria-label="Mamuri — Beranda">
+            <img
+              src="/assets/mamuri/logo.webp"
+              width="640"
+              height="257"
+              alt="Mamuri — Masak Mudah Setiap Hari"
+            />
+          </a>
+          <a class="topbar-cta" href="#offering">Pesan Sekarang</a>
+        </header>
+
+        <main class="stage" id="top">
           <HeroSection />
           <ProblemSection />
           <SolutionSection />

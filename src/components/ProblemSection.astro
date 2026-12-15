@@ -2,20 +2,22 @@
 import { PROBLEMS } from "../data/mamuri";
 ---
 
-<section class="problem" aria-labelledby="problem-title">
-  <p class="section-ribbon dark">REALITA DI DAPUR</p>
-  <h2 class="section-title white" id="problem-title">
-    Masak setiap hari, kok ribet banget?
-  </h2>
-  <ul class="problem-list">
-    {PROBLEMS.map((item) => (
-      <li class="problem-item">
-        <span class="problem-icon" aria-hidden="true">✕</span>
-        <span>{item}</span>
-      </li>
-    ))}
-  </ul>
-  <p class="problem-closing">
-    Padahal, masak buat keluarga nggak harus serumit itu.
-  </p>
+<section class="section-pad" aria-labelledby="problem-title">
+  <div class="problem-card">
+    <span class="eyebrow light">REALITA DI DAPUR</span>
+    <h2 class="section-title light" id="problem-title">
+      Masak setiap hari, kok ribet banget?
+    </h2>
+    <ul class="problem-list">
+      {PROBLEMS.map((item, index) => (
+        <li class="problem-item">
+          <span class="problem-num">0{index + 1}</span>
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+    <p class="problem-closing">
+      Padahal, masak buat keluarga nggak harus serumit itu.
+    </p>
+  </div>
 </section>

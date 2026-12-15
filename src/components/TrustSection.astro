@@ -1,43 +1,43 @@
 ---
 import { TRUST_BADGES } from "../data/mamuri";
+import Icon from "./Icon.astro";
 ---
 
-<section class="trust" aria-labelledby="trust-title">
-  <p class="section-ribbon dark">TERPERCAYA &amp; AMAN</p>
-  <h2 class="section-title white" id="trust-title">
-    Buktikan sendiri praktisnya masak pakai Mamuri!
-  </h2>
+<section class="section-pad trust" aria-labelledby="trust-title">
+  <div class="trust-shell">
+    <span class="eyebrow green">TERPERCAYA &amp; AMAN</span>
+    <h2 class="section-title" id="trust-title">
+      Buktikan sendiri praktisnya masak pakai Mamuri!
+    </h2>
 
-  <div class="trust-badges" aria-label="Jaminan kualitas Mamuri">
-    {TRUST_BADGES.map((item) => (
-      <div class="trust-badge">
-        <strong>{item.label}</strong>
-        <span>{item.detail}</span>
-      </div>
-    ))}
-  </div>
+    <div class="trust-badges" aria-label="Jaminan kualitas Mamuri">
+      {TRUST_BADGES.map((item) => (
+        <div class="trust-badge">
+          <span class="trust-icon">
+            <Icon name="shield" size={20} />
+          </span>
+          <strong>{item.label}</strong>
+          <span>{item.detail}</span>
+        </div>
+      ))}
+    </div>
 
-  <div class="proof-stage">
-    <p class="proof-label">GALERI HASIL MASAKAN &amp; ULASAN PELANGGAN</p>
-    <p class="proof-note">
-      Ruang ini disiapkan khusus untuk menampilkan ulasan asli pelanggan, rating aktual, serta
-      foto dan video hasil masakan pelanggan Mamuri yang terverifikasi.
-    </p>
-    <div class="proof-slots" aria-hidden="true">
-      <div class="proof-slot">
-        <span>Ulasan Asli<br />Pelanggan</span>
-      </div>
-      <div class="proof-slot">
-        <span>Video Hasil<br />Masakan</span>
-      </div>
-      <div class="proof-slot">
-        <span>Rating Aktual<br />Terverifikasi</span>
+    <div class="proof-stage">
+      <p class="proof-label">GALERI ULASAN &amp; HASIL MASAKAN PELANGGAN</p>
+      <p class="proof-note">
+        Area visual khusus untuk menampilkan ulasan asli pelanggan, rating aktual, dan video hasil
+        masakan pelanggan Mamuri yang terverifikasi.
+      </p>
+      <div class="proof-slots" aria-hidden="true">
+        <div class="proof-slot">Ulasan Asli<br />Pelanggan</div>
+        <div class="proof-slot">Video Hasil<br />Masakan</div>
+        <div class="proof-slot">Rating Aktual<br />Terverifikasi</div>
       </div>
     </div>
-  </div>
 
-  <a class="btn trust-btn" href="#offering" data-cta="trust">
-    <img src="/assets/figma/whatsapp.svg" width="24" height="24" alt="" />
-    <span>YUK, COBA MAMURI SEKARANG!</span>
-  </a>
+    <a class="btn btn-primary" href="#offering" data-cta="trust">
+      <span>YUK, COBA MAMURI SEKARANG!</span>
+      <Icon name="arrow" size={18} />
+    </a>
+  </div>
 </section>

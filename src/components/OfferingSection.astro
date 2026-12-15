@@ -1,13 +1,14 @@
 ---
 import { OFFERS } from "../data/mamuri";
+import Icon from "./Icon.astro";
 ---
 
-<section class="offering tex" id="offering" aria-labelledby="offering-title">
-  <p class="section-ribbon red">PENAWARAN SPESIAL</p>
-  <h2 class="section-title red" id="offering-title">
+<section class="section-pad offering" id="offering" aria-labelledby="offering-title">
+  <span class="eyebrow crimson">PENAWARAN SPESIAL</span>
+  <h2 class="section-title" id="offering-title">
     Coba satu atau stok dua biar makin hemat!
   </h2>
-  <p class="offering-sub">
+  <p class="section-lead">
     Pilih paket sesuai kebutuhan dapurmu dan nikmati bonus ilmu masak dari Mamuri.
   </p>
 
@@ -15,14 +16,15 @@ import { OFFERS } from "../data/mamuri";
     {OFFERS.map((offer) => (
       <article class={`offer-card ${offer.featured ? "is-featured" : ""}`}>
         {offer.savingsBadge && <span class="offer-ribbon">{offer.savingsBadge}</span>}
-        <div class="offer-head">
-          <span class="offer-kicker">
-            {offer.label} <span>|</span> {offer.qtyLabel}
-          </span>
-          <div class="offer-price-row">
-            {offer.strikePrice && <span class="offer-strike">{offer.strikePrice}</span>}
-            <strong class="offer-price">{offer.priceFormatted}</strong>
-          </div>
+
+        <div class="offer-meta">
+          <span class="offer-kicker">{offer.label}</span>
+          <span class="offer-qty">{offer.qtyLabel}</span>
+        </div>
+
+        <div class="offer-price-row">
+          <strong class="offer-price">{offer.priceFormatted}</strong>
+          {offer.strikePrice && <span class="offer-strike">{offer.strikePrice}</span>}
         </div>
 
         <p class="offer-lead">{offer.lead}</p>
@@ -31,20 +33,22 @@ import { OFFERS } from "../data/mamuri";
         <ul class="offer-bullets">
           {offer.bullets.map((bullet) => (
             <li>
-              <img src="/assets/figma/check.svg" width="18" height="18" alt="" />
+              <span class="offer-check">
+                <Icon name="check" size={18} />
+              </span>
               <span>{bullet}</span>
             </li>
           ))}
         </ul>
 
         <a
-          class={`btn offer-btn ${offer.featured ? "btn-red" : ""}`}
+          class={`btn ${offer.featured ? "btn-primary" : "btn-outline"}`}
           href="#pesan"
           data-select-package={offer.id}
           data-select-combo={offer.combos[0]}
         >
-          <img src="/assets/figma/whatsapp.svg" width="22" height="22" alt="" />
           <span>{offer.cta}</span>
+          <Icon name="arrow" size={18} />
         </a>
       </article>
     ))}

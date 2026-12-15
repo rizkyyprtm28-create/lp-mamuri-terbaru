@@ -2,11 +2,12 @@
 import { MENU_IDEAS, STEPS } from "../data/mamuri";
 ---
 
-<section class="demo" aria-labelledby="demo-title">
-  <h2 class="section-title white" id="demo-title">
+<section class="section-pad demo" aria-labelledby="demo-title">
+  <span class="eyebrow cocoa">1001 INSPIRASI MENU</span>
+  <h2 class="section-title" id="demo-title">
     Satu bumbu, banyak menu favorit keluarga!
   </h2>
-  <p class="demo-sub">
+  <p class="section-lead">
     Hari ini nasi goreng, besok sayur sop, lusa ayam lada hitam? Nggak perlu gonta-ganti bumbu
     setiap ganti menu.
   </p>
@@ -17,23 +18,18 @@ import { MENU_IDEAS, STEPS } from "../data/mamuri";
     ))}
   </ul>
 
-  <div class="demo-steps-box">
-    <h3 class="demo-steps-title">Masak praktis dalam 3 langkah</h3>
-    <div class="steps-grid">
-      {STEPS.map((step) => (
-        <div class="step">
-          <span class="step-badge">{step.step}</span>
-          <img
-            class="ambient-float"
-            src={step.image}
-            width={step.width}
-            height={step.height}
-            alt={step.alt}
-            loading="lazy"
-          />
-          <p>{step.label}</p>
-        </div>
+  <div class="steps-card">
+    <h3 class="steps-heading">Masak praktis dalam 3 langkah</h3>
+    <ol class="steps-list">
+      {STEPS.map((item) => (
+        <li class="step-row">
+          <span class="step-num">{item.step}</span>
+          <div class="step-copy">
+            <strong>{item.title}</strong>
+            <p>{item.label}</p>
+          </div>
+        </li>
       ))}
-    </div>
+    </ol>
   </div>
 </section>

@@ -1,17 +1,30 @@
-<section class="closing tex" aria-labelledby="closing-title">
-  <h2 class="closing-title" id="closing-title">
-    Hidup udah banyak ribetnya, masak jangan ikutan ribet.
-  </h2>
-  <p class="closing-copy">
-    Mulai sekarang, bikin urusan dapur lebih praktis bersama Mamuri. Nggak cuma dapat bumbu, kamu
-    juga punya tempat mencari inspirasi dan berdiskusi soal masakan.
-  </p>
-  <a class="btn closing-btn" href="#pesan" data-cta="closing">
-    <span class="cta-shine-wrap" aria-hidden="true">
-      <span class="cta-shine"></span>
-    </span>
-    <img src="/assets/figma/whatsapp.svg" width="24" height="24" alt="" />
-    <span>PESAN BUMBU AJAIB MAMURI SEKARANG!</span>
-  </a>
-  <p class="closing-brand">Mamuri — Bumbu Ajaib Serbaguna · Masak Mudah Setiap Hari</p>
+---
+import Icon from "./Icon.astro";
+---
+
+<section class="section-pad closing" aria-labelledby="closing-title">
+  <div class="closing-card">
+    <img
+      class="closing-logo"
+      src="/assets/mamuri/logo.webp"
+      width="640"
+      height="257"
+      alt="Mamuri"
+      loading="lazy"
+    />
+    <h2 class="closing-title" id="closing-title">
+      Hidup udah banyak ribetnya, masak jangan ikutan ribet.
+    </h2>
+    <p class="closing-copy">
+      Mulai sekarang, bikin urusan dapur lebih praktis bersama Mamuri. Nggak cuma dapat bumbu, kamu
+      juga punya tempat mencari inspirasi dan berdiskusi soal masakan.
+    </p>
+    <a class="btn btn-gold" href="#pesan" data-cta="closing">
+      <span>PESAN BUMBU AJAIB MAMURI SEKARANG!</span>
+      <Icon name="arrow" size={18} />
+    </a>
+  </div>
+  <footer class="site-footer">
+    <p>Mamuri — Bumbu Ajaib Serbaguna · Masak Mudah Setiap Hari</p>
+  </footer>
 </section>

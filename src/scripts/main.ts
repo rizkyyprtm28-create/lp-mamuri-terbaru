@@ -137,10 +137,10 @@ function initMotion(): void {
 
   const groups: Array<[string, number]> = [
     [".problem-item", 65],
-    [".benefit-card", 55],
+    [".benefit-tile", 55],
     [".value-card", 75],
     [".menu-chip", 35],
-    [".step", 80],
+    [".step-row", 75],
     [".variant-card", 80],
     [".trust-badge", 60],
     [".offer-card", 90],
@@ -155,17 +155,11 @@ function initMotion(): void {
 
   const singleReveals = [
     ".section-title",
-    ".hl",
-    ".solution-copy",
-    ".solution-visual",
-    ".value-sub",
-    ".value-summary",
-    ".demo-sub",
+    ".section-lead",
+    ".solution-stage",
     ".proof-stage",
-    ".offering-sub",
-    ".order-title",
-    ".closing-title",
-    ".closing-copy",
+    ".order-card",
+    ".closing-card",
   ];
 
   singleReveals.forEach((selector) => {

@@ -1,92 +1,96 @@
 ---
 import { DISPLAY_PHONE, OFFERS } from "../data/mamuri";
+import Icon from "./Icon.astro";
 ---
 
-<section class="order" id="pesan" aria-labelledby="order-title">
-  <h2 class="order-title" id="order-title">
-    Isi form, admin Mamuri<br />balas lewat WhatsApp
-  </h2>
-  <p class="order-sub">
-    Bonus akses e-course, member area, dan konsultasi chef langsung aktif setelah pesanan
-    dikonfirmasi.
-  </p>
+<section class="section-pad order-section" id="pesan" aria-labelledby="order-title">
+  <div class="order-card">
+    <span class="eyebrow green">FORM PEMESANAN</span>
+    <h2 class="section-title" id="order-title">
+      Pesan langsung lewat WhatsApp Admin Mamuri
+    </h2>
+    <p class="section-lead">
+      Bonus akses e-course, member area, dan konsultasi chef langsung aktif setelah pesanan
+      dikonfirmasi.
+    </p>
 
-  <form class="order-form" id="order-form" novalidate>
-    <div class="field">
-      <label for="nama">Nama</label>
-      <input
-        id="nama"
-        name="nama"
-        type="text"
-        autocomplete="name"
-        placeholder="Nama pemesan"
-        required
-      />
-    </div>
-
-    <div class="field">
-      <label for="paket">Pilih Paket</label>
-      <div class="select-wrap">
-        <select id="paket" name="paket" required>
-          {OFFERS.map((offer) => (
-            <option value={offer.id} selected={offer.featured}>
-              {offer.label} — {offer.qtyLabel} ({offer.priceFormatted})
-            </option>
-          ))}
-        </select>
-      </div>
-    </div>
-
-    <div class="field-row">
+    <form class="order-form" id="order-form" novalidate>
       <div class="field">
-        <label for="kombinasi">Varian / Kombinasi</label>
+        <label for="nama">Nama</label>
+        <input
+          id="nama"
+          name="nama"
+          type="text"
+          autocomplete="name"
+          placeholder="Nama pemesan"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="paket">Pilih Paket</label>
         <div class="select-wrap">
-          <select id="kombinasi" name="kombinasi" required>
-            <option value="1 MSG + 1 Non-MSG">1 MSG + 1 Non-MSG</option>
-            <option value="2 MSG">2 MSG</option>
-            <option value="2 Non-MSG">2 Non-MSG</option>
+          <select id="paket" name="paket" required>
+            {OFFERS.map((offer) => (
+              <option value={offer.id} selected={offer.featured}>
+                {offer.label} — {offer.qtyLabel} ({offer.priceFormatted})
+              </option>
+            ))}
           </select>
         </div>
       </div>
 
-      <div class="field field-qty">
-        <label for="jumlah">Jumlah Paket</label>
+      <div class="field-row">
+        <div class="field">
+          <label for="kombinasi">Varian / Kombinasi</label>
+          <div class="select-wrap">
+            <select id="kombinasi" name="kombinasi" required>
+              <option value="1 MSG + 1 Non-MSG">1 MSG + 1 Non-MSG</option>
+              <option value="2 MSG">2 MSG</option>
+              <option value="2 Non-MSG">2 Non-MSG</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="jumlah">Jumlah Paket</label>
+          <input
+            id="jumlah"
+            name="jumlah"
+            type="number"
+            inputmode="numeric"
+            min="1"
+            max="20"
+            step="1"
+            value="1"
+            required
+          />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="catatan">Pesan tambahan (boleh kosong)</label>
         <input
-          id="jumlah"
-          name="jumlah"
-          type="number"
-          inputmode="numeric"
-          min="1"
-          max="20"
-          step="1"
-          value="1"
-          required
+          id="catatan"
+          name="catatan"
+          type="text"
+          placeholder="Contoh: kirim besok pagi / tanya ongkir ke Bandung"
         />
       </div>
-    </div>
 
-    <div class="field">
-      <label for="catatan">Pesan tambahan (boleh kosong)</label>
-      <input
-        id="catatan"
-        name="catatan"
-        type="text"
-        placeholder="Contoh: kirim besok pagi / tanya ongkir ke Bandung"
-      />
-    </div>
+      <div class="order-total-bar" aria-live="polite">
+        <span>Estimasi total pesanan</span>
+        <strong id="order-total">Rp99.000</strong>
+      </div>
 
-    <div class="order-total-bar" aria-live="polite">
-      <span>Estimasi total pesanan</span>
-      <strong id="order-total">Rp99.000</strong>
-    </div>
+      <p class="form-status" id="form-status" role="status"></p>
 
-    <p class="form-status" id="form-status" role="status"></p>
+      <button class="btn btn-wa" type="submit" aria-describedby="form-status">
+        <Icon name="whatsapp" size={20} />
+        <span>Kirim Pesanan ke WhatsApp</span>
+      </button>
+    </form>
 
-    <button class="btn order-btn" type="submit" aria-describedby="form-status">
-      <img src="/assets/figma/whatsapp.svg" width="24" height="24" alt="" />
-      <span>Kirim Pesanan ke WhatsApp</span>
-    </button>
-  </form>
-
-  <p class="order-number">WhatsApp Admin: {DISPLAY_PHONE}</p>
+    <p class="order-number">WhatsApp Admin Mamuri: {DISPLAY_PHONE}</p>
+  </div>
 </section>

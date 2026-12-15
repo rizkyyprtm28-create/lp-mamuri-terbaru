@@ -1,11 +1,12 @@
 ---
 import { VARIANTS } from "../data/mamuri";
+import Icon from "./Icon.astro";
 ---
 
-<section class="variants tex" id="varian-section" aria-labelledby="variants-title">
-  <p class="section-ribbon green">PILIHAN VARIAN</p>
-  <h2 class="section-title red" id="variants-title">Pilih bumbu sesuai kebutuhanmu!</h2>
-  <p class="hl">TERSEDIA MSG &amp; NON-MSG</p>
+<section class="section-pad variants" id="varian-section" aria-labelledby="variants-title">
+  <span class="eyebrow green">PILIHAN VARIAN</span>
+  <h2 class="section-title" id="variants-title">Pilih bumbu sesuai kebutuhanmu!</h2>
+  <p class="section-lead">Tersedia dua pilihan rasa untuk kebutuhan dapur keluargamu.</p>
 
   <div class="variant-grid">
     {VARIANTS.map((variant) => (
@@ -15,8 +16,8 @@ import { VARIANTS } from "../data/mamuri";
         data-select-package="coba-coba"
         data-select-combo={variant.defaultCombo}
       >
-        <span class={`variant-badge badge-${variant.accent}`}>{variant.badge}</span>
-        <div class="variant-img-wrap">
+        <div class="variant-stage">
+          <span class={`variant-pill pill-${variant.accent}`}>{variant.badge}</span>
           <img
             class="ambient-float"
             src={variant.image}
@@ -30,7 +31,10 @@ import { VARIANTS } from "../data/mamuri";
           <h3>{variant.name}</h3>
           <p class="variant-weight">{variant.weight}</p>
           <p class="variant-desc">{variant.description}</p>
-          <span class="variant-pick">Pilih {variant.name} →</span>
+          <span class="variant-cta">
+            <span>Pilih {variant.name}</span>
+            <Icon name="arrow" size={15} />
+          </span>
         </div>
       </a>
     ))}

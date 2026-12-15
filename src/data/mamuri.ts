@@ -45,8 +45,8 @@ export interface OfferPackage {
 
 export const BRAND_NAME = "Mamuri";
 export const BRAND_TAGLINE = "Bumbu Ajaib Serbaguna";
-export const WHATSAPP_NUMBER = "6289681962091";
-export const DISPLAY_PHONE = "0896-8196-2091";
+export const WHATSAPP_NUMBER = "6282227776521";
+export const DISPLAY_PHONE = "0822-2777-6521";
 
 export const HERO = {
   eyebrow: "Bumbu Ajaib Serbaguna · 195g",

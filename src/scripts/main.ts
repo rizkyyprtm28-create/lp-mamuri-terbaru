@@ -18,6 +18,20 @@ function openWhatsAppChat(phone: string, message: string): void {
 }
 
 export function initLandingPage(): void {
+  if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+  }
+
+  if (!window.location.hash) {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior });
+  }
+
+  window.addEventListener("pageshow", () => {
+    if (!window.location.hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior });
+    }
+  });
+
   const form = document.getElementById("order-form") as HTMLFormElement | null;
   const statusEl = document.getElementById("form-status");
   const paketSelect = document.getElementById("paket") as HTMLSelectElement | null;
@@ -61,6 +75,18 @@ export function initLandingPage(): void {
 
     updateTotal();
   }
+
+  document.querySelectorAll<HTMLAnchorElement>('a[href^="#"]').forEach((anchor) => {
+    anchor.addEventListener("click", (event) => {
+      const targetId = anchor.getAttribute("href")?.slice(1);
+      if (!targetId) return;
+      const targetEl = document.getElementById(targetId);
+      if (!targetEl) return;
+
+      event.preventDefault();
+      targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
 
   document.querySelectorAll<HTMLElement>("[data-select-package]").forEach((trigger) => {
     trigger.addEventListener("click", () => {

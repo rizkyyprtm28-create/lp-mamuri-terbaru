@@ -30,7 +30,7 @@ import ClosingSection from "../components/ClosingSection.astro";
       property="og:description"
       content="Cukup satu bumbu untuk 1001 menu masakan. Tersedia varian MSG dan Non-MSG, gratis akses e-course & member area, serta konsultasi dengan chef."
     />
-    <meta property="og:image" content="/assets/mamuri/mamuri-msg.webp" />
+    <meta property="og:image" content="/assets/mamuri/hero-mamuri.webp" />
     <meta property="og:image:alt" content="Bumbu Ajaib Serbaguna Mamuri" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Mamuri — Bumbu Ajaib Serbaguna" />
@@ -38,15 +38,24 @@ import ClosingSection from "../components/ClosingSection.astro";
       name="twitter:description"
       content="Cukup satu bumbu untuk 1001 menu masakan. Mulai Rp55.000 sudah termasuk bonus e-course & konsultasi chef."
     />
-    <meta name="twitter:image" content="/assets/mamuri/mamuri-msg.webp" />
+    <meta name="twitter:image" content="/assets/mamuri/hero-mamuri.webp" />
     <title>Mamuri — Bumbu Ajaib Serbaguna | Masak Mudah Setiap Hari</title>
     <link rel="icon" href="/assets/mamuri/logo.png" type="image/png" />
+    <link rel="preload" as="image" href="/assets/mamuri/hero-mamuri.webp" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script is:inline>
+      if ("scrollRestoration" in history) {
+        history.scrollRestoration = "manual";
+      }
+      if (!window.location.hash) {
+        window.scrollTo(0, 0);
+      }
+    </script>
   </head>
   <body>
     <a class="skip" href="#pesan">Lewati ke formulir pesanan</a>

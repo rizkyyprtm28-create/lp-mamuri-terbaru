@@ -104,7 +104,7 @@ h3 {
 
 .shell {
   width: 100%;
-  max-width: 540px;
+  max-width: 480px;
   margin-inline: auto;
   background: var(--cream);
   min-height: 100vh;
@@ -112,7 +112,7 @@ h3 {
 }
 
 .stage {
-  --px: calc(min(100vw, 540px) / 412);
+  --px: calc(min(100vw, 480px) / 412);
   width: 100%;
   overflow: hidden;
   display: flex;
@@ -295,164 +295,96 @@ h3 {
   transform: translateY(-1px);
 }
 
-/* SECTION 01: HERO (Original Header Style + Seamless Dome) */
+/* SECTION 01: HERO */
 .hero {
   background: var(--cream);
-  padding: 22px 18px 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+}
+
+.hero-canvas {
+  position: relative;
+  width: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  background: #f5f5f3;
+}
+
+.hero-bg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 7.4cqw;
+  left: 0;
+  right: 0;
+  padding-inline: 5cqw;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-}
-
-.hero-logo {
-  width: 118px;
-  height: auto;
-  margin-bottom: 10px;
+  z-index: 2;
+  pointer-events: none;
 }
 
 .hero-eyebrow {
-  font-size: 14px;
+  font-size: 3cqw;
+  line-height: 1.2;
   font-weight: 700;
   color: var(--green);
-  margin-bottom: 8px;
+  margin-bottom: 1.3cqw;
+  max-width: 56cqw;
 }
 
 .hero-title {
-  font-size: clamp(29px, 7.6vw, 35px);
+  font-size: 6cqw;
   line-height: 1.12;
+  letter-spacing: -0.02em;
   color: var(--red);
-  margin-bottom: 12px;
-  max-width: 390px;
+  margin-bottom: 1.8cqw;
+  max-width: 84cqw;
+  text-shadow: 0 1px 10px rgba(255, 255, 255, 0.85);
 }
 
 .hero .hl {
-  margin-bottom: 14px;
+  font-size: 3.35cqw;
+  line-height: 1.2;
+  padding: 1.1cqw 3.4cqw;
+  border-radius: 1.6cqw;
+  margin-bottom: 1.7cqw;
 }
 
 .hero-copy {
-  font-size: 15px;
-  line-height: 1.55;
+  font-size: 2.95cqw;
+  line-height: 1.4;
+  font-weight: 500;
   color: var(--text-main);
-  max-width: 380px;
-  margin-bottom: 14px;
-}
-
-.hero-stage {
-  position: relative;
-  width: calc(100% + 36px);
-  margin-inline: -18px;
-  padding-top: 14px;
-  min-height: 270px;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-}
-
-.hero-ellipse {
-  position: absolute;
-  bottom: -2px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 132%;
-  height: 170px;
-  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
-  background: var(--red);
-  z-index: 0;
-}
-
-.hero-jars {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  width: 100%;
-  padding-bottom: 8px;
-}
-
-.hero-jar {
-  width: clamp(175px, 46vw, 215px);
-  height: auto;
-  filter: drop-shadow(0 14px 20px rgba(0, 0, 0, 0.22));
-  animation: heroPop 0.65s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-}
-
-.jar-msg {
-  margin-right: -28px;
-  transform: rotate(-4deg);
-  z-index: 2;
-}
-
-.jar-non-msg {
-  margin-left: -12px;
-  transform: rotate(4deg) translateY(-6px);
-  z-index: 1;
-}
-
-.badge {
-  position: absolute;
-  z-index: 3;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: #ffffff;
-  border: 1.5px solid #f0dfd0;
-  border-radius: 999px;
-  padding: 7px 13px;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
-  text-align: left;
-}
-
-.badge img {
-  width: 18px;
-  height: auto;
-  flex-shrink: 0;
-}
-
-.badge-check {
-  color: var(--green);
-  display: inline-flex;
-  flex-shrink: 0;
-}
-
-.badge p {
-  font-family: "Bricolage Grotesque", sans-serif;
-  font-weight: 700;
-  font-size: 11.5px;
-  line-height: 1.25;
-  color: #1f1f1f;
-}
-
-.badge-left {
-  top: 8px;
-  left: 14px;
-  animation: badgeIn 0.5s 0.15s ease-out both;
-}
-
-.badge-right {
-  bottom: 16px;
-  right: 14px;
-  animation: badgeIn 0.5s 0.28s ease-out both;
+  max-width: 86cqw;
+  text-shadow: 0 1px 8px rgba(255, 255, 255, 0.9);
 }
 
 .hero-offer-band {
-  width: calc(100% + 36px);
-  margin-inline: -18px;
+  width: 100%;
   background: var(--red);
-  padding: 18px 20px 28px;
+  padding: 18px 20px 26px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 15px;
   align-items: center;
 }
 
 .hero-offer-text {
-  font-size: 14.8px;
+  font-size: 14.5px;
   line-height: 1.5;
   font-weight: 700;
   color: var(--cream);
-  max-width: 390px;
+  max-width: 400px;
 }
 
 .hero-btn {

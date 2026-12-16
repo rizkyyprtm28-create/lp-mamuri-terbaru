@@ -3,48 +3,21 @@ import { HERO } from "../data/mamuri";
 import Icon from "./Icon.astro";
 ---
 
-<section class="hero tex" aria-labelledby="hero-title">
-  <img
-    class="hero-logo"
-    src="/assets/mamuri/logo.webp"
-    width="640"
-    height="257"
-    alt="Mamuri — Masak Mudah Setiap Hari"
-  />
-  <p class="hero-eyebrow">{HERO.eyebrow}</p>
-  <h1 class="hero-title" id="hero-title">{HERO.title}</h1>
-  <p class="hl">{HERO.highlight}</p>
-  <p class="hero-copy">{HERO.description}</p>
-
-  <div class="hero-stage">
-    <div class="hero-ellipse" aria-hidden="true"></div>
-    <div class="hero-jars">
-      <img
-        class="hero-jar jar-msg"
-        src="/assets/mamuri/mamuri-msg.webp"
-        width="800"
-        height="800"
-        alt="Bumbu Ajaib Serbaguna Mamuri MSG 195g"
-        fetchpriority="high"
-      />
-      <img
-        class="hero-jar jar-non-msg"
-        src="/assets/mamuri/mamuri-non-msg.webp"
-        width="800"
-        height="800"
-        alt="Bumbu Ajaib Serbaguna Mamuri Non-MSG 195g"
-        fetchpriority="high"
-      />
-    </div>
-    <div class="badge badge-left">
-      <img src="/assets/mamuri/halal.svg" width="16" height="28" alt="" />
-      <p>Halal · BPOM<br />Tanpa Pengawet</p>
-    </div>
-    <div class="badge badge-right">
-      <span class="badge-check">
-        <Icon name="check" size={20} />
-      </span>
-      <p>Hingga 20x Masak<br />per Botol (195g)</p>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-canvas">
+    <img
+      class="hero-bg"
+      src="/assets/mamuri/hero-mamuri.webp"
+      width="1080"
+      height="1556"
+      alt="Ibu memasak hidangan praktis menggunakan Bumbu Ajaib Serbaguna Mamuri MSG dan Non-MSG"
+      fetchpriority="high"
+    />
+    <div class="hero-overlay">
+      <p class="hero-eyebrow">{HERO.eyebrow}</p>
+      <h1 class="hero-title" id="hero-title">{HERO.title}</h1>
+      <p class="hl">{HERO.highlight}</p>
+      <p class="hero-copy">{HERO.description}</p>
     </div>
   </div>
 

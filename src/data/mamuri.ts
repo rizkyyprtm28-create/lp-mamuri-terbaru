@@ -55,7 +55,7 @@ export const HERO = {
   description:
     "Cukup satu bumbu untuk 1001 menu masakan. Nggak perlu repot ngulek, racik banyak bumbu, atau pusing atur takaran setiap hari.",
   offerNote:
-    "Mulai Rp55.000, sudah dapat Bumbu Ajaib Mamuri, akses e-course & member area, serta konsultasi dengan chef.",
+    "Mulai Rp35.000, sudah dapat Bumbu Ajaib Mamuri, akses e-course & member area, serta konsultasi dengan chef.",
   cta: "MAU MASAK LEBIH PRAKTIS!",
 };
 
@@ -182,12 +182,14 @@ export const OFFERS: OfferPackage[] = [
     id: "coba-coba",
     label: "PAKET COBA-COBA",
     qtyLabel: "1 BOTOL",
-    price: 55000,
-    priceFormatted: "Rp55.000",
+    price: 35000,
+    priceFormatted: "Rp35.000",
+    strikePrice: "Rp55.000",
+    savingsBadge: "HEMAT Rp20.000",
     lead: "Baru pertama kali coba Mamuri? Rasakan sendiri praktisnya!",
     choiceNote: "Pilih: 1 MSG atau 1 Non-MSG.",
     bullets: [
-      "Hingga 20 kali masak (estimasi Rp2.750 sekali masak).",
+      "Hingga 20 kali masak (estimasi Rp1.750 sekali masak).",
       "FREE e-course & member area.",
       "FREE konsultasi dengan chef.",
     ],
@@ -198,14 +200,14 @@ export const OFFERS: OfferPackage[] = [
     id: "hemat",
     label: "PAKET HEMAT",
     qtyLabel: "2 BOTOL",
-    price: 99000,
-    priceFormatted: "Rp99.000",
+    price: 68000,
+    priceFormatted: "Rp68.000",
     strikePrice: "Rp110.000",
-    savingsBadge: "HEMAT Rp11.000",
-    lead: "Hemat Rp11.000 dibandingkan beli dua botol satuan!",
+    savingsBadge: "HEMAT Rp42.000",
+    lead: "Hemat Rp42.000 dari harga normal dua botol!",
     choiceNote: "Bebas pilih kombinasi: 2 MSG, 2 Non-MSG, atau 1 MSG + 1 Non-MSG.",
     bullets: [
-      "Hingga 40 kali masak (estimasi Rp2.475 sekali masak).",
+      "Hingga 40 kali masak (estimasi Rp1.700 sekali masak).",
       "FREE e-course & member area.",
       "FREE konsultasi dengan chef.",
       "Stok lebih banyak, harga per botol lebih hemat.",

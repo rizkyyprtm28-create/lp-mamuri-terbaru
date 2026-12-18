@@ -889,35 +889,22 @@ h3 {
   font-weight: 800;
   letter-spacing: 0.06em;
   color: var(--gold);
-  margin-bottom: 6px;
-}
-
-.proof-note {
-  font-size: 13px;
-  line-height: 1.48;
-  color: #ecf7f0;
   margin-bottom: 12px;
 }
 
-.proof-slots {
+.proof-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
 }
 
-.proof-slot {
-  min-height: 68px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.09);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 8px;
-  font-size: 11px;
-  line-height: 1.35;
-  font-weight: 700;
-  color: var(--cream);
+.proof-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+  object-fit: cover;
 }
 
 .trust {

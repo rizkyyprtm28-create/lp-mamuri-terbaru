@@ -457,17 +457,16 @@ h3 {
   box-shadow: var(--shadow-sm);
 }
 
-.solution-jars {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 14px;
+.solution-photo-wrap {
+  border-radius: 14px;
+  overflow: hidden;
 }
 
-.solution-jars img {
-  width: 145px;
-  filter: drop-shadow(0 10px 14px rgba(35, 24, 21, 0.14));
+.solution-photo-wrap img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
 }
 
 .solution-quote {
@@ -921,6 +920,10 @@ h3 {
   color: var(--cream);
 }
 
+.trust {
+  padding-bottom: 18px;
+}
+
 .trust-shell .btn-primary {
   background: var(--gold);
   color: var(--dark);
@@ -931,8 +934,18 @@ h3 {
   background: #f5c352;
 }
 
+.trust-proof-note {
+  margin-top: 14px;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #fff6d6;
+}
+
 /* SECTION 09: OFFERING */
 .offering {
+  padding-top: 20px;
   text-align: center;
 }
 
@@ -1065,6 +1078,70 @@ h3 {
 /* ORDER FORM */
 .order-section {
   background: var(--red);
+}
+
+.promo-countdown {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+.promo-cd-label {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.promo-cd-grid {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.promo-cd-box {
+  min-width: 62px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: rgba(35, 24, 21, 0.35);
+  border: 1.5px solid rgba(255, 209, 104, 0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.promo-cd-box strong {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.promo-cd-box span {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--gold);
+  margin-top: 2px;
+}
+
+.promo-cd-sep {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--gold);
+}
+
+.promo-cd-sub {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--cream);
 }
 
 .order-card {
@@ -1219,6 +1296,66 @@ h3 {
   font-size: 12px;
   font-weight: 700;
   color: var(--text-muted);
+}
+
+/* SECTION 11: MARKETPLACE */
+.marketplace {
+  padding-top: 4px;
+  padding-bottom: 34px;
+}
+
+.marketplace-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 18px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.marketplace-title {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 16.5px;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--dark);
+  margin-bottom: 16px;
+}
+
+.marketplace-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.marketplace-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 50px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border);
+  background: var(--cream);
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--dark);
+  transition: transform 0.14s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.marketplace-btn img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.marketplace-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--red);
 }
 
 /* Animations */

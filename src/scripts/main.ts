@@ -155,7 +155,47 @@ export function initLandingPage(): void {
     showStatus("Pratinjau: nomor WhatsApp toko belum diatur.");
   }
 
+  initCountdown();
   initMotion();
+}
+
+function initCountdown(): void {
+  const hoursEl = document.getElementById("cd-hours");
+  const minutesEl = document.getElementById("cd-minutes");
+  const secondsEl = document.getElementById("cd-seconds");
+  if (!hoursEl || !minutesEl || !secondsEl) return;
+
+  const STORAGE_KEY = "mamuri_promo_end";
+  const DURATION_MS = 2 * 60 * 60 * 1000 + 15 * 60 * 1000;
+
+  let endTime = Number(localStorage.getItem(STORAGE_KEY) || 0);
+  if (!endTime || endTime <= Date.now()) {
+    endTime = Date.now() + DURATION_MS;
+    localStorage.setItem(STORAGE_KEY, String(endTime));
+  }
+
+  const pad = (n: number) => String(n).padStart(2, "0");
+
+  const render = () => {
+    let diff = endTime - Date.now();
+    if (diff <= 0) {
+      endTime = Date.now() + DURATION_MS;
+      localStorage.setItem(STORAGE_KEY, String(endTime));
+      diff = DURATION_MS;
+    }
+
+    const totalSec = Math.floor(diff / 1000);
+    const hrs = Math.floor(totalSec / 3600);
+    const mins = Math.floor((totalSec % 3600) / 60);
+    const secs = totalSec % 60;
+
+    hoursEl.textContent = pad(hrs);
+    minutesEl.textContent = pad(mins);
+    secondsEl.textContent = pad(secs);
+  };
+
+  render();
+  window.setInterval(render, 1000);
 }
 
 function initMotion(): void {

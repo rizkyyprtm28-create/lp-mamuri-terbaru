@@ -4,6 +4,27 @@ import Icon from "./Icon.astro";
 ---
 
 <section class="section-pad order-section" id="pesan" aria-labelledby="order-title">
+  <div class="promo-countdown" aria-live="off">
+    <p class="promo-cd-label">Batas Waktu Promo</p>
+    <div class="promo-cd-grid" id="promo-countdown">
+      <div class="promo-cd-box">
+        <strong id="cd-hours">02</strong>
+        <span>Jam</span>
+      </div>
+      <span class="promo-cd-sep" aria-hidden="true">:</span>
+      <div class="promo-cd-box">
+        <strong id="cd-minutes">00</strong>
+        <span>Menit</span>
+      </div>
+      <span class="promo-cd-sep" aria-hidden="true">:</span>
+      <div class="promo-cd-box">
+        <strong id="cd-seconds">00</strong>
+        <span>Detik</span>
+      </div>
+    </div>
+    <p class="promo-cd-sub">Check Out secepatnya</p>
+  </div>
+
   <div class="order-card">
     <span class="eyebrow green">FORM PEMESANAN</span>
     <h2 class="section-title" id="order-title">

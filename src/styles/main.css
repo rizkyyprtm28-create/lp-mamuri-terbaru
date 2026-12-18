@@ -892,19 +892,85 @@ h3 {
   margin-bottom: 12px;
 }
 
-.proof-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+.proof-slider-wrap {
+  display: flex;
+  flex-direction: column;
   gap: 10px;
 }
 
-.proof-grid img {
+.proof-slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 14px;
+}
+
+.proof-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.proof-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  padding: 2px;
+}
+
+.proof-slide img {
   width: 100%;
   height: auto;
   border-radius: 12px;
   border: 1.5px solid rgba(255, 255, 255, 0.25);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
-  object-fit: cover;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.proof-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.proof-nav {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.proof-nav:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.proof-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.proof-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.35);
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.proof-dots span.is-active {
+  width: 18px;
+  border-radius: 999px;
+  background: var(--gold);
 }
 
 .trust {

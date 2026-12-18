@@ -24,27 +24,51 @@ import Icon from "./Icon.astro";
 
     <div class="proof-stage">
       <p class="proof-label">GALERI ULASAN &amp; HASIL MASAKAN PELANGGAN</p>
-      <div class="proof-grid">
-        <img
-          src="/assets/mamuri/testimoni-1.webp"
-          alt="Testimoni pelanggan Mamuri 1"
-          loading="lazy"
-        />
-        <img
-          src="/assets/mamuri/testimoni-2.webp"
-          alt="Testimoni pelanggan Mamuri 2"
-          loading="lazy"
-        />
-        <img
-          src="/assets/mamuri/testimoni-3.webp"
-          alt="Testimoni pelanggan Mamuri 3"
-          loading="lazy"
-        />
-        <img
-          src="/assets/mamuri/testimoni-4.webp"
-          alt="Testimoni pelanggan Mamuri 4"
-          loading="lazy"
-        />
+      <div class="proof-slider-wrap">
+        <div class="proof-slider" id="proof-slider" aria-label="Galeri testimoni pelanggan">
+          <div class="proof-slide">
+            <img
+              src="/assets/mamuri/testimoni-1.webp"
+              alt="Testimoni pelanggan Mamuri 1"
+              loading="lazy"
+            />
+          </div>
+          <div class="proof-slide">
+            <img
+              src="/assets/mamuri/testimoni-2.webp"
+              alt="Testimoni pelanggan Mamuri 2"
+              loading="lazy"
+            />
+          </div>
+          <div class="proof-slide">
+            <img
+              src="/assets/mamuri/testimoni-3.webp"
+              alt="Testimoni pelanggan Mamuri 3"
+              loading="lazy"
+            />
+          </div>
+          <div class="proof-slide">
+            <img
+              src="/assets/mamuri/testimoni-4.webp"
+              alt="Testimoni pelanggan Mamuri 4"
+              loading="lazy"
+            />
+          </div>
+        </div>
+        <div class="proof-controls">
+          <button type="button" class="proof-nav" id="proof-prev" aria-label="Testimoni sebelumnya">
+            ‹
+          </button>
+          <div class="proof-dots" id="proof-dots" aria-hidden="true">
+            <span class="is-active"></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <button type="button" class="proof-nav" id="proof-next" aria-label="Testimoni berikutnya">
+            ›
+          </button>
+        </div>
       </div>
     </div>
 

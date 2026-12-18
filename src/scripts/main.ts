@@ -156,7 +156,44 @@ export function initLandingPage(): void {
   }
 
   initCountdown();
+  initProofSlider();
   initMotion();
+}
+
+function initProofSlider(): void {
+  const slider = document.getElementById("proof-slider");
+  const prevBtn = document.getElementById("proof-prev");
+  const nextBtn = document.getElementById("proof-next");
+  const dots = document.querySelectorAll<HTMLElement>("#proof-dots span");
+  if (!slider) return;
+
+  const slideCount = dots.length || 4;
+
+  const updateDots = () => {
+    const width = slider.clientWidth || 1;
+    const idx = Math.max(0, Math.min(slideCount - 1, Math.round(slider.scrollLeft / width)));
+    dots.forEach((dot, i) => dot.classList.toggle("is-active", i === idx));
+  };
+
+  prevBtn?.addEventListener("click", () => {
+    const width = slider.clientWidth;
+    if (slider.scrollLeft <= 10) {
+      slider.scrollTo({ left: width * (slideCount - 1), behavior: "smooth" });
+    } else {
+      slider.scrollBy({ left: -width, behavior: "smooth" });
+    }
+  });
+
+  nextBtn?.addEventListener("click", () => {
+    const width = slider.clientWidth;
+    if (slider.scrollLeft + width >= slider.scrollWidth - 10) {
+      slider.scrollTo({ left: 0, behavior: "smooth" });
+    } else {
+      slider.scrollBy({ left: width, behavior: "smooth" });
+    }
+  });
+
+  slider.addEventListener("scroll", updateDots, { passive: true });
 }
 
 function initCountdown(): void {
